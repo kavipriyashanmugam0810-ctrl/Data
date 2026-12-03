@@ -17,3 +17,24 @@
 .grade{display:inline-block;font:600 1.3rem var(--serif);padding:.1rem .8rem;border-radius:8px;border:2px solid currentColor}
 .grade.ok{color:var(--ok)}.grade.warn{color:var(--warn)}.grade.bad{color:var(--bad)}
 .hint{margin:1rem 0 0;padding:.6rem .8rem;border-left:3px solid var(--warn);background:var(--bg);border-radius:6px;font-size:.88rem}
+.drop.compact{padding:1.1rem 1.3rem;text-align:left}
+.quick{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.quick h2{margin-bottom:.1rem}.quick p{margin:0}
+
+/* ---- design refresh ---- */
+.stat{--c:var(--accent);position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--line) 65%,transparent);border-radius:14px;box-shadow:var(--shadow);padding:1rem 1.1rem 1rem 1.4rem;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 10%,var(--surface)),var(--surface) 65%);animation:rise .45s ease both}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
+.stat.ok{--c:var(--ok)}.stat.bad{--c:var(--bad)}.stat.warn{--c:var(--warn)}
+.stat .n{font-size:2.3rem;letter-spacing:-.02em}
+.stat.ok .n,.stat.bad .n,.stat.warn .n{color:var(--c)}
+.stats .stat:nth-child(2){animation-delay:.05s}.stats .stat:nth-child(3){animation-delay:.1s}.stats .stat:nth-child(4){animation-delay:.15s}.stats .stat:nth-child(5){animation-delay:.2s}.stats .stat:nth-child(6){animation-delay:.25s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.drop.compact{padding:1.6rem 1.8rem;border:2px dashed color-mix(in srgb,var(--accent) 45%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 16%,var(--surface)),var(--surface) 72%);box-shadow:var(--shadow)}
+.drop.compact.over{border-style:solid}
+.quick h2{font-size:1.55rem}
+.bar .fill{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 65%,#fff),var(--accent))}
+.bar .track{height:14px}
+.grade{background:color-mix(in srgb,currentColor 12%,transparent);padding:.15rem .95rem}
+.donutbox svg{filter:drop-shadow(0 4px 10px color-mix(in srgb,var(--ok) 25%,transparent))}
+.activity li{align-items:center}
+.activity li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;order:-1}
